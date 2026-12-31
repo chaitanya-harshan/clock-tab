@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Clock Tab",
+  "version": "1.0.0",
+  "description": "A beautiful clock new tab page with short, thoughtful quotes",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage", "geolocation", "tabs"],
+  "action": {
+    "default_icon": {
+      "16": "icons/pikachu.png",
+      "32": "icons/pikachu.png",
+      "48": "icons/pikachu.png",
+      "128": "icons/pikachu.png"
+    },
+    "default_title": "Open Clock Tab"
+  },
+  "icons": {
+    "16": "icons/pikachu.png",
+    "32": "icons/pikachu.png",
+    "48": "icons/pikachu.png",
+    "128": "icons/pikachu.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
